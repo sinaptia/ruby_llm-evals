@@ -101,8 +101,8 @@ GEM
       rexml
     crass (1.0.8)
     date (3.6.0)
-    debug (1.12.0)
-      irb (~> 1.10)
+    debug (1.13.0)
+      irb (~> 1.17)
       reline (>= 0.3.8)
     diff-lcs (2.1.0)
     dotenv (3.2.0)
@@ -237,7 +237,7 @@ GEM
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
