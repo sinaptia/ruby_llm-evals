@@ -101,7 +101,7 @@ GEM
       rexml
     crass (1.0.8)
     date (3.6.0)
-    debug (1.13.0)
+    debug (1.13.3)
       irb (~> 1.17)
       reline (>= 0.3.8)
     diff-lcs (2.1.0)
@@ -233,7 +233,7 @@ GEM
       zeitwerk (~> 2.6)
     rainbow (3.1.1)
     rake (13.4.2)
-    rbs (4.3.0)
+    rbs (4.4.0)
       logger
       prism (>= 1.6.0)
       tsort
